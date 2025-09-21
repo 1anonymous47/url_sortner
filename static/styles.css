@@ -1,0 +1,16 @@
+body{
+    background-color: hsl(0, 0%, 95%);
+}
+#headlinecont {
+    width: 50%;        /* or any width */
+    margin: auto;   
+    background: hsl(0, 0%, 95%); /* just to see it */
+}
+#headlinetxt
+{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+
+
+}
